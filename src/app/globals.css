@@ -1,0 +1,19 @@
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial; background:#0b1220; color:#eaf0ff}
+a{color:inherit;text-decoration:none}
+.container{max-width:1100px;margin:0 auto;padding:24px}
+.card{background:#121a2b;border:1px solid #223055;border-radius:16px;padding:18px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.btn{border:1px solid #2b3a63;background:#1a2550;color:#eaf0ff;padding:10px 14px;border-radius:12px;cursor:pointer}
+.btn.primary{background:#4f46e5;border-color:#4f46e5}
+.input{width:100%;padding:10px 12px;border-radius:12px;border:1px solid #2b3a63;background:#0b1220;color:#eaf0ff}
+.small{opacity:.75;font-size:12px}
+.badge{display:inline-block;padding:4px 10px;border-radius:999px;border:1px solid #2b3a63;background:#0b1220;font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:12px}
+.col6{grid-column:span 6}
+.col12{grid-column:span 12}
+@media(max-width:900px){.col6{grid-column:span 12}}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 0}
+.navlinks{display:flex;gap:12px;flex-wrap:wrap}
+.hr{height:1px;background:#223055;margin:16px 0}
